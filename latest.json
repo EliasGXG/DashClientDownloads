@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "- Microsoft-Login ist jetzt aktiv: „Mit Microsoft anmelden“ → Code auf microsoft.com/link eingeben",
-  "pub_date": "2026-12-15T18:55:04Z",
+  "version": "0.1.5",
+  "notes": "- Test-Login entfernt – Anmeldung nur noch mit Microsoft-Konto",
+  "pub_date": "2026-12-15T19:00:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkpDVktKakFsWDF1YWZuM2ppc1lzK2pNZkgxbmlTRlNKcnd1dVo4WkgrMjhSOEE3U05oYkpMTGxlWFAyNklXZ0dlTXVUTHVYU0ZsUlFORmI5SFo1RUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwOTAzCWZpbGU6RGFzaENsaWVudF8wLjEuNF94NjQtc2V0dXAuZXhlCk10MTV0QlFZL3J1cDVtS0d1Yzk5U2NQZDQzQ1hNdHJhUWxwMi84OEFjTHlvVzg4ek5sQkxJZWJza1d0VXFXa3AzV1cveDRXUjVaWEM3Z2prdklHR0N3PT0K",
-      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkpWWjJtVDA2NDRtNkNFMENKMURpSEtiVnRjcXg5KzlZeVdMMWlxNitTMUdrWTQzdDlBRUcwcmRTRm95Unovd0FQT3Y3WkVPTG1IUFFibGgzOFg3RmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYxMjM2CWZpbGU6RGFzaENsaWVudF8wLjEuNV94NjQtc2V0dXAuZXhlClZWR2JWeGxvUncxcHVlVlNrVGdFNGdCRTFUaUFnaCs3TVBZeHFGTEV1cFNrbkZoeE1PcC9OZlMyYkM4NHZrN3FtQy83UExzRUtQQ3ljYklNRjIrZkNRPT0K",
+      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.5_x64-setup.exe"
     }
   }
 }
