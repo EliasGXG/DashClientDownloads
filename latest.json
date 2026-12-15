@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "- Neues App-Icon: jetzt auch in der Taskleiste gut sichtbar\n- Discord-Aktivität (in den Einstellungen abschaltbar)\n- Schriftzug oben links in normaler Schrift\n- Auto-Updater über GitHub",
-  "pub_date": "2026-12-15T18:30:22Z",
+  "version": "0.1.2",
+  "notes": "- Test-Update: kleines BETA-Schild oben links neben „Dash Client“",
+  "pub_date": "2026-12-15T18:41:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYktxVDVYbXZwSzhva2dqYzN4R0FFUGhTY2VOdDFLN1NnM2trZjk0dzZNMzBDemhWWEYyMForenMwSkRJT1NUSFd4TnlhV2U0dDRpLzBNZzJlY1VhdkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5NDIyCWZpbGU6RGFzaENsaWVudF8wLjEuMV94NjQtc2V0dXAuZXhlCkpDeWZURXJvV0Q5UnppbTNjclZuRXNIbXIxaW5WZ3Nwa0VQT2xNWkI4aG9wTTNzN2pDQzd3NVIvdFVKVit2dWJ3ZkdVbFBvcWhVTHRWbm9hM2U3RUNBPT0K",
-      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkt2cHM2WWtwVWtRcnBSSDZlRlJoZm9jTXhETXhibWl3U2lhc0hvZm5oc0UvWDhPUm1Zcmloc3o0ejUwS2pCWVNRcUViL3Jmb0gySGt6T0JZb3VzL0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwMDY1CWZpbGU6RGFzaENsaWVudF8wLjEuMl94NjQtc2V0dXAuZXhlCnB4M3VMVk83U0ZIK0VFazc3SzVsQVl1RXEwZDJRUUxZSGJFaHNPUWtIZWU3cnJzT2UrU0JqSFlvdGxmZFBKVWVYWU1wRzU2R0lCOUNTRDhDRGcyM0F3PT0K",
+      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.2_x64-setup.exe"
     }
   }
 }
