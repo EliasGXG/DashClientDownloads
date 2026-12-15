@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "notes": "- Test-Update: kleines BETA-Schild oben links neben „Dash Client“",
-  "pub_date": "2026-12-15T18:41:06Z",
+  "version": "0.1.3",
+  "notes": "- Updates erscheinen jetzt auch in der Glocke (Benachrichtigungen)\n- „Später“ gilt 48 Stunden, danach kommt eine Erinnerung oben rechts",
+  "pub_date": "2026-12-15T18:45:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkt2cHM2WWtwVWtRcnBSSDZlRlJoZm9jTXhETXhibWl3U2lhc0hvZm5oc0UvWDhPUm1Zcmloc3o0ejUwS2pCWVNRcUViL3Jmb0gySGt6T0JZb3VzL0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwMDY1CWZpbGU6RGFzaENsaWVudF8wLjEuMl94NjQtc2V0dXAuZXhlCnB4M3VMVk83U0ZIK0VFazc3SzVsQVl1RXEwZDJRUUxZSGJFaHNPUWtIZWU3cnJzT2UrU0JqSFlvdGxmZFBKVWVYWU1wRzU2R0lCOUNTRDhDRGcyM0F3PT0K",
-      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkZydUJLSUprNy9RQUNWeFlOR0wxZkVnRkhpTGtBYWhnQ0lyeEI0blpYVjVqdjNvNlhsZWV5RzNEd2NrV1NCWUNZd0RpS3g0OG5NcVp5TkphU1M4dGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYwMzM0CWZpbGU6RGFzaENsaWVudF8wLjEuM194NjQtc2V0dXAuZXhlCjNJNS92WWxuQ2hvcmRFczNUK1llUnRNWUF2Zjk4Sk0zbUFjMFN0UzhGZ3JUNndtSTFLZk5lM3Y4RW9RVnZHdStwdVk3bkxiTmZoR0tXSnd5WTJabkJ3PT0K",
+      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.3_x64-setup.exe"
     }
   }
 }
