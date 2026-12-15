@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "- Test-Login entfernt – Anmeldung nur noch mit Microsoft-Konto",
-  "pub_date": "2026-12-15T19:00:38Z",
+  "version": "0.1.6",
+  "notes": "- Neue Seite „Mods“: Profile erstellen, Mods/Ressourcenpakete/Shader von Modrinth installieren\n- Nötige Abhängigkeiten (z. B. Fabric API) werden automatisch mitinstalliert\n- Mods an/aus schalten und entfernen, Profil-Ordner öffnen, Profil direkt starten\n- Offizielle Versionsbilder von Mojang auf der Startseite (ohne Internet: Dash-Pixel-Art)",
+  "pub_date": "2026-12-15T19:15:42Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkpWWjJtVDA2NDRtNkNFMENKMURpSEtiVnRjcXg5KzlZeVdMMWlxNitTMUdrWTQzdDlBRUcwcmRTRm95Unovd0FQT3Y3WkVPTG1IUFFibGgzOFg3RmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYxMjM2CWZpbGU6RGFzaENsaWVudF8wLjEuNV94NjQtc2V0dXAuZXhlClZWR2JWeGxvUncxcHVlVlNrVGdFNGdCRTFUaUFnaCs3TVBZeHFGTEV1cFNrbkZoeE1PcC9OZlMyYkM4NHZrN3FtQy83UExzRUtQQ3ljYklNRjIrZkNRPT0K",
-      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa2d6WXptWHdQYkJoU3NTN3BrV0pSVVd5KzBVZjYzUUtDdEg0QmJVbU9SckkvTVdTamY0OVBrRWlBRDZtSmdYem1rS0dmZ21UOEZDbVM2RzdsSFFuYVdHaVgvL1BrZFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzYyMTQxCWZpbGU6RGFzaENsaWVudF8wLjEuNl94NjQtc2V0dXAuZXhlClBHUjhkMlo2QkhTZ0NBenA1azRsZmZRL25CaW53aTg5SHZsYmw2UXhUeXNPMnA3TmY4WDJRK3lxNXhOaWNMOVREd0s4RTZrY1ZtYXgyMWVHM2k5QUR3PT0K",
+      "url": "https://raw.githubusercontent.com/EliasGXG/DashClientDownloads/updates/windows/DashClient_0.1.6_x64-setup.exe"
     }
   }
 }
